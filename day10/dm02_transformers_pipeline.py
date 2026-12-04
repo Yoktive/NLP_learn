@@ -41,7 +41,7 @@ def dm04_test_question_answering():
     my_model = pipeline(task='question-answering',
                         model=r'D:\develop\pythonDemo\pyDemo06\PretrainedModel\chinese_pretrain_mrc_roberta_wwm_ext_large')
 
-    context = '我叫汤圆，我是一个小狗，我喜欢吃东西和睡大觉'
+    context = '我叫汤圆,我是一个小狗,我喜欢吃东西和睡大觉'
     questions = ['我叫什么？', '我是什么物种', '我的爱好是什么']
 
     output = my_model(question=questions, context=context)
